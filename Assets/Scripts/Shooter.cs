@@ -7,6 +7,7 @@ public class Shooter : MonoBehaviour
     public GameObject bulletPrefab;
     public float bulletSpeed = 5f;
 
+
     private void Update()
     {
         if (Input.GetKeyDown(KeyCode.Mouse0))

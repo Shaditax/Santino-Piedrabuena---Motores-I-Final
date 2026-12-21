@@ -1,7 +1,7 @@
 using System.Collections;
 using TMPro;
-using UnityEditor.Animations;
 using UnityEngine;
+using UnityEngine.Animations;
 using UnityEngine.AI;
 using UnityEngine.UI;
 
@@ -19,11 +19,6 @@ public class HealthSystem : MonoBehaviour
         animatorController = GetComponentInChildren<Animator>();
         agent = GetComponent<NavMeshAgent>();
         hitbox = GetComponent<CapsuleCollider>();
-    }
-
-    void Update()
-    {
-        
     }
 
     private void OnCollisionEnter(Collision collision)
